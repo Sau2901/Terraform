@@ -1,4 +1,4 @@
-i# Terraform AWS EC2 Setup
+# Terraform AWS EC2 Setup
 
 This repository contains Terraform configuration to provision two EC2 instances on AWS:
 - One Ubuntu instance
